@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Skills catalog",
+  "type": "object",
+  "minProperties": 1,
+  "propertyNames": {"$ref": "#/$defs/id"},
+  "additionalProperties": {
+    "type": "object",
+    "required": ["collection", "requires"],
+    "properties": {
+      "collection": {"$ref": "#/$defs/id"},
+      "requires": {
+        "type": "array",
+        "uniqueItems": true,
+        "items": {"type": "string", "pattern": "^[a-z0-9][a-z0-9@._:-]*$"}
+      }
+    },
+    "oneOf": [
+      {
+        "required": ["local"],
+        "properties": {"local": {"$ref": "#/$defs/path"}}
+      },
+      {
+        "required": ["repo", "rev", "hash", "path"],
+        "properties": {
+          "repo": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9][A-Za-z0-9._-]*$", "not": {"pattern": "\\s"}},
+          "rev": {"type": "string", "pattern": "^[0-9a-f]{40}$", "maxLength": 40},
+          "hash": {"type": "string", "pattern": "^sha256-[A-Za-z0-9+/]{42}[AEIMQUYcgkosw048]=$", "maxLength": 51},
+          "path": {"$ref": "#/$defs/path"}
+        }
+      }
+    ],
+    "unevaluatedProperties": false
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 64, "not": {"pattern": "\\s"}},
+    "path": {
+      "type": "string",
+      "pattern": "^[.]?[A-Za-z0-9_][A-Za-z0-9._-]*(/[.]?[A-Za-z0-9_][A-Za-z0-9._-]*)*$",
+      "not": {"pattern": "\\s"}
+    }
+  }
+}

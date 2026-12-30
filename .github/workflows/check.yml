@@ -1,0 +1,23 @@
+name: Check catalog
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@v31
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python3 -m pip install check-jsonschema jsonschema PyYAML
+      - run: python3 -m unittest discover -s tests
+      - run: check-jsonschema --schemafile catalog.schema.json catalog.json
+      - run: npx --yes markdownlint-cli2@0.25.0 README.md

@@ -1,0 +1,1966 @@
+{
+  "ai-behavior-trees-utility-ai": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/disciplines/ai-behavior-trees-utility-ai"
+  },
+  "architect": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/architect"
+  },
+  "arena": {
+    "collection": "pstack",
+    "requires": [
+      "subagents",
+      "profile:pstack-models"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/arena"
+  },
+  "audio-design": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/disciplines/audio-design"
+  },
+  "automate-me": {
+    "collection": "pstack",
+    "requires": [
+      "cursor:transcripts",
+      "cursor:skills",
+      "subagents"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/automate-me"
+  },
+  "babysit": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/babysit"
+  },
+  "banner-design": {
+    "collection": "ui-ux-pro-max",
+    "requires": [],
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "rev": "24355cfcc5296872bd9ebda9fe523f8b92230075",
+    "hash": "sha256-sQxVhAWd4x3KkPmuNAJgwKJY/c+STCRIxN3BoSLQ9jw=",
+    "path": ".claude/skills/banner-design"
+  },
+  "benchmark-checklist": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/benchmark-checklist"
+  },
+  "bevy-ecs": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/other-engines/bevy-ecs"
+  },
+  "blast-radius": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/blast-radius"
+  },
+  "bootstrap": {
+    "collection": "local",
+    "requires": [
+      "claude-code",
+      "cli:bash",
+      "cli:make",
+      "cli:jq",
+      "cli:git",
+      "cli:gh"
+    ],
+    "local": "skills/bootstrap"
+  },
+  "brainstorming": {
+    "collection": "superpowers",
+    "requires": [
+      "cli:node",
+      "cli:bash"
+    ],
+    "repo": "obra/superpowers",
+    "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
+    "path": "skills/brainstorming"
+  },
+  "brand": {
+    "collection": "ui-ux-pro-max",
+    "requires": [
+      "cli:node",
+      "cli:python3"
+    ],
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "rev": "24355cfcc5296872bd9ebda9fe523f8b92230075",
+    "hash": "sha256-sQxVhAWd4x3KkPmuNAJgwKJY/c+STCRIxN3BoSLQ9jw=",
+    "path": ".claude/skills/brand"
+  },
+  "bro": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/bro"
+  },
+  "camera-systems": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/disciplines/camera-systems"
+  },
+  "card-game": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/genres/card-game"
+  },
+  "ccs-align": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/ccs-align"
+  },
+  "claude-md-improver": {
+    "collection": "claude-plugins-official",
+    "requires": [
+      "claude-code"
+    ],
+    "repo": "anthropics/claude-plugins-official",
+    "rev": "c976f697a0dd0ea98e9836908c6954f490674239",
+    "hash": "sha256-YpD1aY2qbQWz56v7EeuQDZNbUCZTEbecILQQN08uPJ0=",
+    "path": "plugins/claude-md-management/skills/claude-md-improver"
+  },
+  "cloud-sync": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/cloud-sync"
+  },
+  "context7": {
+    "collection": "local",
+    "requires": [
+      "mcp:context7"
+    ],
+    "local": "skills/context7"
+  },
+  "correct": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/correct"
+  },
+  "council-mode": {
+    "collection": "npm",
+    "requires": [
+      "npm:pi-subagents@0.90.0"
+    ],
+    "repo": "nicobailon/pi-subagents",
+    "rev": "f8248a7d0851df3dec8313764bd0be89d261003d",
+    "hash": "sha256-I8vK89gZ2o6nTL3N0vvE2/BHJVGJMS4m/VspBlsGYvE=",
+    "path": "skills/council-mode"
+  },
+  "create-formal-verification-skill": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/create-formal-verification-skill"
+  },
+  "create-game-assets": {
+    "collection": "gamedev",
+    "requires": [
+      "cli:python3",
+      "python:pillow"
+    ],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/disciplines/create-game-assets"
+  },
+  "create-verification-skill": {
+    "collection": "pstack",
+    "requires": [
+      "cursor:skills"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/create-verification-skill"
+  },
+  "defold-core": {
+    "collection": "gamedev",
+    "requires": [
+      "cli:python3"
+    ],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/other-engines/defold-core"
+  },
+  "design": {
+    "collection": "ui-ux-pro-max",
+    "requires": [
+      "cli:python3",
+      "skill:brand",
+      "skill:design-system"
+    ],
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "rev": "24355cfcc5296872bd9ebda9fe523f8b92230075",
+    "hash": "sha256-sQxVhAWd4x3KkPmuNAJgwKJY/c+STCRIxN3BoSLQ9jw=",
+    "path": ".claude/skills/design"
+  },
+  "design-is": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/design-is"
+  },
+  "design-system": {
+    "collection": "ui-ux-pro-max",
+    "requires": [
+      "cli:node",
+      "cli:python3"
+    ],
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "rev": "24355cfcc5296872bd9ebda9fe523f8b92230075",
+    "hash": "sha256-sQxVhAWd4x3KkPmuNAJgwKJY/c+STCRIxN3BoSLQ9jw=",
+    "path": ".claude/skills/design-system"
+  },
+  "diagnosing-superpowers": {
+    "collection": "superpowers",
+    "requires": [],
+    "repo": "obra/superpowers",
+    "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
+    "path": "skills/diagnosing-superpowers"
+  },
+  "dialogue-systems": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/disciplines/dialogue-systems"
+  },
+  "dispatching-parallel-agents": {
+    "collection": "superpowers",
+    "requires": [
+      "subagents"
+    ],
+    "repo": "obra/superpowers",
+    "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
+    "path": "skills/dispatching-parallel-agents"
+  },
+  "do": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/do"
+  },
+  "ebitengine-game": {
+    "collection": "gamedev",
+    "requires": [
+      "cli:python3"
+    ],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/ebitengine/ebitengine-game"
+  },
+  "executing-plans": {
+    "collection": "superpowers",
+    "requires": [
+      "cli:git",
+      "cli:bash",
+      "skill:subagent-driven-development"
+    ],
+    "repo": "obra/superpowers",
+    "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
+    "path": "skills/executing-plans"
+  },
+  "figure-it-out": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/figure-it-out"
+  },
+  "finishing-a-development-branch": {
+    "collection": "superpowers",
+    "requires": [
+      "cli:git",
+      "cli:gh"
+    ],
+    "repo": "obra/superpowers",
+    "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
+    "path": "skills/finishing-a-development-branch"
+  },
+  "fps-shooter": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/genres/fps-shooter"
+  },
+  "frontend-design": {
+    "collection": "claude-plugins-official",
+    "requires": [],
+    "repo": "anthropics/claude-plugins-official",
+    "rev": "c976f697a0dd0ea98e9836908c6954f490674239",
+    "hash": "sha256-YpD1aY2qbQWz56v7EeuQDZNbUCZTEbecILQQN08uPJ0=",
+    "path": "plugins/frontend-design/skills/frontend-design"
+  },
+  "game-ai": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/disciplines/game-ai"
+  },
+  "game-docs": {
+    "collection": "gamedev",
+    "requires": [
+      "cli:python3"
+    ],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/workflows/game-docs"
+  },
+  "game-feel": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/disciplines/game-feel"
+  },
+  "game-from-ontology": {
+    "collection": "local",
+    "requires": [
+      "skill:ontology",
+      "skill:router",
+      "profile:ontology-rules"
+    ],
+    "local": "skills/game-from-ontology"
+  },
+  "game-jam": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/workflows/game-jam"
+  },
+  "game-ui-ux": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/disciplines/game-ui-ux"
+  },
+  "godot-2d-movement": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-2d-movement"
+  },
+  "godot-3d-essentials": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-3d-essentials"
+  },
+  "godot-animation": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-animation"
+  },
+  "godot-audio": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-audio"
+  },
+  "godot-csharp": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-csharp"
+  },
+  "godot-export": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-export"
+  },
+  "godot-gdscript": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-gdscript"
+  },
+  "godot-gdscript-headless-testing": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-gdscript-headless-testing"
+  },
+  "godot-multiplayer": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-multiplayer"
+  },
+  "godot-nodes-scenes": {
+    "collection": "gamedev",
+    "requires": [
+      "cli:python3"
+    ],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-nodes-scenes"
+  },
+  "godot-physics": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-physics"
+  },
+  "godot-resources": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-resources"
+  },
+  "godot-shaders": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-shaders"
+  },
+  "godot-signals-groups": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-signals-groups"
+  },
+  "godot-tilemap": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-tilemap"
+  },
+  "godot-ui-control": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/godot/godot-ui-control"
+  },
+  "graphify": {
+    "collection": "local",
+    "requires": [
+      "cli:graphify",
+      "cli:python3",
+      "subagents"
+    ],
+    "local": "skills/graphify"
+  },
+  "how": {
+    "collection": "pstack",
+    "requires": [
+      "subagents"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/how"
+  },
+  "how-it-works": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/how-it-works"
+  },
+  "i-have-adhd": {
+    "collection": "i-have-adhd",
+    "requires": [
+      "plugin:i-have-adhd"
+    ],
+    "repo": "ayghri/i-have-adhd",
+    "rev": "1ecea1993b7fce257ffbd686c070948b5e07eda6",
+    "hash": "sha256-GTqrnZxQvzo/ogAuUrffkOaMK1BYm/4rAZsnfmDt7DU=",
+    "path": "skills/i-have-adhd"
+  },
+  "in-your-own-words": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/in-your-own-words"
+  },
+  "input-systems": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/disciplines/input-systems"
+  },
+  "interrogate": {
+    "collection": "pstack",
+    "requires": [
+      "subagents",
+      "profile:pstack-models",
+      "skill:arena",
+      "skill:in-your-own-words"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/interrogate"
+  },
+  "itch-publish": {
+    "collection": "gamedev",
+    "requires": [
+      "cli:butler"
+    ],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/workflows/itch-publish"
+  },
+  "ketchup": {
+    "collection": "pstack",
+    "requires": [
+      "skill:bro"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/ketchup"
+  },
+  "ketchup-video": {
+    "collection": "pstack",
+    "requires": [
+      "skill:ketchup",
+      "video-renderer"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/ketchup-video"
+  },
+  "knowledge-agent": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/knowledge-agent"
+  },
+  "learn-codebase": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/learn-codebase"
+  },
+  "level-design": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/disciplines/level-design"
+  },
+  "llm-council": {
+    "collection": "local",
+    "requires": [
+      "subagents"
+    ],
+    "local": "skills/llm-council"
+  },
+  "love2d-core": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/other-engines/love2d-core"
+  },
+  "maintain-formal-verification-skill": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/maintain-formal-verification-skill"
+  },
+  "maintain-verification-skill": {
+    "collection": "pstack",
+    "requires": [
+      "cursor:skills",
+      "subagents"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/maintain-verification-skill"
+  },
+  "make-bot-ui": {
+    "collection": "pstack",
+    "requires": [
+      "grok:routines",
+      "cli:node"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/make-bot-ui"
+  },
+  "make-plan": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/make-plan"
+  },
+  "markitdown": {
+    "collection": "local",
+    "requires": [
+      "cli:markitdown"
+    ],
+    "local": "skills/markitdown"
+  },
+  "mem-search": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/mem-search"
+  },
+  "mode-creator": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/mode-creator"
+  },
+  "no-comments": {
+    "collection": "pstack",
+    "requires": [
+      "agent:comment-sicko",
+      "subagents"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/no-comments"
+  },
+  "no-prose": {
+    "collection": "pstack",
+    "requires": [
+      "skill:poteto-mode",
+      "subagents"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/no-prose"
+  },
+  "oh-my-issues": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/oh-my-issues"
+  },
+  "ontology": {
+    "collection": "ontology",
+    "requires": [],
+    "repo": "M4jor-Tom/claude-ontology-skill",
+    "rev": "83580144b48276d69b71a69a70a77ece0448e939",
+    "hash": "sha256-TbqFcDrcMO3ST5+Bmsk98JswQ4/246rwG3hhPiZfXTU=",
+    "path": "skills/ontology"
+  },
+  "pathfinder": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/pathfinder"
+  },
+  "performance-optimization": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/disciplines/performance-optimization"
+  },
+  "phaser-arcade-physics": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/web-engines/phaser-arcade-physics"
+  },
+  "phaser-core": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/web-engines/phaser-core"
+  },
+  "physics-tuning": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/disciplines/physics-tuning"
+  },
+  "pi-subagents": {
+    "collection": "npm",
+    "requires": [
+      "npm:pi-subagents@0.90.0"
+    ],
+    "repo": "nicobailon/pi-subagents",
+    "rev": "f8248a7d0851df3dec8313764bd0be89d261003d",
+    "hash": "sha256-I8vK89gZ2o6nTL3N0vvE2/BHJVGJMS4m/VspBlsGYvE=",
+    "path": "skills/pi-subagents"
+  },
+  "pixijs-rendering": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/web-engines/pixijs-rendering"
+  },
+  "platformer": {
+    "collection": "gamedev",
+    "requires": [
+      "cli:python3"
+    ],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/genres/platformer"
+  },
+  "playwright-cli": {
+    "collection": "local",
+    "requires": [
+      "cli:playwright-cli",
+      "browser"
+    ],
+    "local": "skills/playwright-cli"
+  },
+  "ponytail": {
+    "collection": "ponytail",
+    "requires": [],
+    "repo": "DietrichGebert/ponytail",
+    "rev": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
+    "hash": "sha256-kNRJM+H0I8UQxFu32lFKUZIgwU7jwZzi5vlVH7XzuAg=",
+    "path": "skills/ponytail"
+  },
+  "ponytail-audit": {
+    "collection": "ponytail",
+    "requires": [],
+    "repo": "DietrichGebert/ponytail",
+    "rev": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
+    "hash": "sha256-kNRJM+H0I8UQxFu32lFKUZIgwU7jwZzi5vlVH7XzuAg=",
+    "path": "skills/ponytail-audit"
+  },
+  "ponytail-debt": {
+    "collection": "ponytail",
+    "requires": [],
+    "repo": "DietrichGebert/ponytail",
+    "rev": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
+    "hash": "sha256-kNRJM+H0I8UQxFu32lFKUZIgwU7jwZzi5vlVH7XzuAg=",
+    "path": "skills/ponytail-debt"
+  },
+  "ponytail-gain": {
+    "collection": "ponytail",
+    "requires": [],
+    "repo": "DietrichGebert/ponytail",
+    "rev": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
+    "hash": "sha256-kNRJM+H0I8UQxFu32lFKUZIgwU7jwZzi5vlVH7XzuAg=",
+    "path": "skills/ponytail-gain"
+  },
+  "ponytail-help": {
+    "collection": "ponytail",
+    "requires": [],
+    "repo": "DietrichGebert/ponytail",
+    "rev": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
+    "hash": "sha256-kNRJM+H0I8UQxFu32lFKUZIgwU7jwZzi5vlVH7XzuAg=",
+    "path": "skills/ponytail-help"
+  },
+  "ponytail-review": {
+    "collection": "ponytail",
+    "requires": [],
+    "repo": "DietrichGebert/ponytail",
+    "rev": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
+    "hash": "sha256-kNRJM+H0I8UQxFu32lFKUZIgwU7jwZzi5vlVH7XzuAg=",
+    "path": "skills/ponytail-review"
+  },
+  "ponytail-task-to-pr": {
+    "collection": "ponytail",
+    "requires": [
+      "cli:git",
+      "cli:gh",
+      "subagents",
+      "skill:ponytail-review"
+    ],
+    "repo": "DietrichGebert/ponytail",
+    "rev": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
+    "hash": "sha256-kNRJM+H0I8UQxFu32lFKUZIgwU7jwZzi5vlVH7XzuAg=",
+    "path": "skills/ponytail-task-to-pr"
+  },
+  "poteto-help": {
+    "collection": "pstack",
+    "requires": [
+      "siblings:pstack",
+      "docs:pstack"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/poteto-help"
+  },
+  "poteto-mode": {
+    "collection": "pstack",
+    "requires": [
+      "siblings:pstack",
+      "agent:poteto-agent",
+      "subagents",
+      "profile:pstack-models",
+      "cli:bash",
+      "cli:bun",
+      "cli:gh",
+      "plugin:cursor-team-kit"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/poteto-mode"
+  },
+  "principle-attack-the-premise": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-attack-the-premise"
+  },
+  "principle-boundary-discipline": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-boundary-discipline"
+  },
+  "principle-build-the-lever": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-build-the-lever"
+  },
+  "principle-encode-lessons-in-structure": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-encode-lessons-in-structure"
+  },
+  "principle-exhaust-the-design-space": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-exhaust-the-design-space"
+  },
+  "principle-experience-first": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-experience-first"
+  },
+  "principle-explain-the-number": {
+    "collection": "pstack",
+    "requires": [
+      "skill:benchmark-checklist"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-explain-the-number"
+  },
+  "principle-fix-root-causes": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-fix-root-causes"
+  },
+  "principle-foundational-thinking": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-foundational-thinking"
+  },
+  "principle-guard-the-context-window": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-guard-the-context-window"
+  },
+  "principle-laziness-protocol": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-laziness-protocol"
+  },
+  "principle-make-operations-idempotent": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-make-operations-idempotent"
+  },
+  "principle-migrate-callers-then-delete-legacy-apis": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-migrate-callers-then-delete-legacy-apis"
+  },
+  "principle-minimize-reader-load": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-minimize-reader-load"
+  },
+  "principle-model-the-domain": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-model-the-domain"
+  },
+  "principle-never-block-on-the-human": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-never-block-on-the-human"
+  },
+  "principle-outcome-oriented-execution": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-outcome-oriented-execution"
+  },
+  "principle-prove-it-works": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-prove-it-works"
+  },
+  "principle-redesign-from-first-principles": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-redesign-from-first-principles"
+  },
+  "principle-separate-before-serializing-shared-state": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-separate-before-serializing-shared-state"
+  },
+  "principle-sequence-verifiable-units": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-sequence-verifiable-units"
+  },
+  "principle-subtract-before-you-add": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-subtract-before-you-add"
+  },
+  "principle-test-behavior-not-implementation": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-test-behavior-not-implementation"
+  },
+  "principle-type-system-discipline": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/principle-type-system-discipline"
+  },
+  "procedural-gen": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/disciplines/procedural-gen"
+  },
+  "prototype-fast": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/workflows/prototype-fast"
+  },
+  "puzzle": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/genres/puzzle"
+  },
+  "pygame-core": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/other-engines/pygame-core"
+  },
+  "recall": {
+    "collection": "pstack",
+    "requires": [
+      "cursor:transcripts",
+      "subagents"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/recall"
+  },
+  "receiving-code-review": {
+    "collection": "superpowers",
+    "requires": [],
+    "repo": "obra/superpowers",
+    "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
+    "path": "skills/receiving-code-review"
+  },
+  "reflect": {
+    "collection": "pstack",
+    "requires": [
+      "cursor:skills"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/reflect"
+  },
+  "reframe": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/reframe"
+  },
+  "requesting-code-review": {
+    "collection": "superpowers",
+    "requires": [
+      "subagents",
+      "cli:git"
+    ],
+    "repo": "obra/superpowers",
+    "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
+    "path": "skills/requesting-code-review"
+  },
+  "roblox-characters": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/other-engines/roblox-characters"
+  },
+  "roblox-datastores": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/other-engines/roblox-datastores"
+  },
+  "roblox-luau": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/other-engines/roblox-luau"
+  },
+  "roblox-networking": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/other-engines/roblox-networking"
+  },
+  "roblox-physics": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/other-engines/roblox-physics"
+  },
+  "roblox-simulator-economy": {
+    "collection": "gamedev",
+    "requires": [
+      "cli:luau"
+    ],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/other-engines/roblox-simulator-economy"
+  },
+  "roblox-studio-workflow": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/other-engines/roblox-studio-workflow"
+  },
+  "roblox-ui": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/other-engines/roblox-ui"
+  },
+  "roguelike": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/genres/roguelike"
+  },
+  "router": {
+    "collection": "gamedev",
+    "requires": [
+      "siblings:gamedev",
+      "profile:skill-paths"
+    ],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "router"
+  },
+  "rpg": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/genres/rpg"
+  },
+  "save-systems": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/disciplines/save-systems"
+  },
+  "setup-pstack": {
+    "collection": "pstack",
+    "requires": [
+      "cursor:rules"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/setup-pstack"
+  },
+  "shader-programming": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/disciplines/shader-programming"
+  },
+  "sharpen": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/sharpen"
+  },
+  "show-me-your-work": {
+    "collection": "pstack",
+    "requires": [
+      "cli:bash",
+      "cursor:transcripts",
+      "subagents",
+      "skill:poteto-mode",
+      "skill:unslop"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/show-me-your-work"
+  },
+  "slides": {
+    "collection": "ui-ux-pro-max",
+    "requires": [
+      "skill:design-system"
+    ],
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "rev": "24355cfcc5296872bd9ebda9fe523f8b92230075",
+    "hash": "sha256-sQxVhAWd4x3KkPmuNAJgwKJY/c+STCRIxN3BoSLQ9jw=",
+    "path": ".claude/skills/slides"
+  },
+  "smart-explore": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/smart-explore"
+  },
+  "standup": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/standup"
+  },
+  "statechart": {
+    "collection": "pstack",
+    "requires": [
+      "runtime:typescript",
+      "toolchain:tla-or-lean"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/statechart"
+  },
+  "steam-publish": {
+    "collection": "gamedev",
+    "requires": [
+      "cli:steamcmd",
+      "cli:python3"
+    ],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/workflows/steam-publish"
+  },
+  "subagent-driven-development": {
+    "collection": "superpowers",
+    "requires": [
+      "subagents",
+      "cli:git",
+      "cli:bash",
+      "skill:requesting-code-review"
+    ],
+    "repo": "obra/superpowers",
+    "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
+    "path": "skills/subagent-driven-development"
+  },
+  "survival-crafting": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/genres/survival-crafting"
+  },
+  "swarm": {
+    "collection": "pstack",
+    "requires": [
+      "cursor:cloud-agents",
+      "profile:pstack-models"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/swarm"
+  },
+  "systematic-debugging": {
+    "collection": "superpowers",
+    "requires": [
+      "cli:bash"
+    ],
+    "repo": "obra/superpowers",
+    "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
+    "path": "skills/systematic-debugging"
+  },
+  "tdd": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/tdd"
+  },
+  "teach": {
+    "collection": "pstack",
+    "requires": [
+      "skill:how",
+      "skill:why",
+      "skill:unslop"
+    ],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/teach"
+  },
+  "technical-writing": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/technical-writing"
+  },
+  "test-driven-development": {
+    "collection": "superpowers",
+    "requires": [],
+    "repo": "obra/superpowers",
+    "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
+    "path": "skills/test-driven-development"
+  },
+  "threejs-gltf-loading": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/web-engines/threejs-gltf-loading"
+  },
+  "threejs-materials-lighting": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/web-engines/threejs-materials-lighting"
+  },
+  "threejs-scene-setup": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/web-engines/threejs-scene-setup"
+  },
+  "timeline-report": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/timeline-report"
+  },
+  "tower-defense": {
+    "collection": "gamedev",
+    "requires": [
+      "cli:python3"
+    ],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/genres/tower-defense"
+  },
+  "typescript-best-practices": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/typescript-best-practices"
+  },
+  "ui-styling": {
+    "collection": "ui-ux-pro-max",
+    "requires": [
+      "cli:python3",
+      "cli:npx"
+    ],
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "rev": "24355cfcc5296872bd9ebda9fe523f8b92230075",
+    "hash": "sha256-sQxVhAWd4x3KkPmuNAJgwKJY/c+STCRIxN3BoSLQ9jw=",
+    "path": ".claude/skills/ui-styling"
+  },
+  "ui-ux-pro-max": {
+    "collection": "ui-ux-pro-max",
+    "requires": [
+      "cli:python3"
+    ],
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "rev": "24355cfcc5296872bd9ebda9fe523f8b92230075",
+    "hash": "sha256-sQxVhAWd4x3KkPmuNAJgwKJY/c+STCRIxN3BoSLQ9jw=",
+    "path": ".claude/skills/ui-ux-pro-max"
+  },
+  "ultra-compact": {
+    "collection": "npm",
+    "requires": [
+      "npm:pi-ultra-compact@1.3.0"
+    ],
+    "repo": "ZachDreamZ/pi-ultra-compact",
+    "rev": "4e50bca9396e8702deaf55b5c2df4686f7bb4850",
+    "hash": "sha256-N6vfvIw5G6PnKqak0sH4vTgV3AC+LKAsuyCoDHNOduk=",
+    "path": "skills/ultra-compact"
+  },
+  "understand": {
+    "collection": "understand-anything",
+    "requires": [
+      "claude-code",
+      "plugin:understand-anything-built",
+      "cli:node",
+      "cli:python3"
+    ],
+    "repo": "Egonex-AI/Understand-Anything",
+    "rev": "6ae71878beb50226a1e4b7e2f52ac6468c86f74b",
+    "hash": "sha256-nD0U8v51JY5ooHg8dHBB9mE1eRNwPxgjgcG4QclhKOM=",
+    "path": "understand-anything-plugin/skills/understand"
+  },
+  "understand-chat": {
+    "collection": "understand-anything",
+    "requires": [
+      "claude-code",
+      "plugin:understand-anything-built",
+      "cli:node",
+      "cli:python3"
+    ],
+    "repo": "Egonex-AI/Understand-Anything",
+    "rev": "6ae71878beb50226a1e4b7e2f52ac6468c86f74b",
+    "hash": "sha256-nD0U8v51JY5ooHg8dHBB9mE1eRNwPxgjgcG4QclhKOM=",
+    "path": "understand-anything-plugin/skills/understand-chat"
+  },
+  "understand-dashboard": {
+    "collection": "understand-anything",
+    "requires": [
+      "claude-code",
+      "plugin:understand-anything-built",
+      "cli:node",
+      "cli:python3"
+    ],
+    "repo": "Egonex-AI/Understand-Anything",
+    "rev": "6ae71878beb50226a1e4b7e2f52ac6468c86f74b",
+    "hash": "sha256-nD0U8v51JY5ooHg8dHBB9mE1eRNwPxgjgcG4QclhKOM=",
+    "path": "understand-anything-plugin/skills/understand-dashboard"
+  },
+  "understand-diff": {
+    "collection": "understand-anything",
+    "requires": [
+      "claude-code",
+      "plugin:understand-anything-built",
+      "cli:node",
+      "cli:python3"
+    ],
+    "repo": "Egonex-AI/Understand-Anything",
+    "rev": "6ae71878beb50226a1e4b7e2f52ac6468c86f74b",
+    "hash": "sha256-nD0U8v51JY5ooHg8dHBB9mE1eRNwPxgjgcG4QclhKOM=",
+    "path": "understand-anything-plugin/skills/understand-diff"
+  },
+  "understand-domain": {
+    "collection": "understand-anything",
+    "requires": [
+      "claude-code",
+      "plugin:understand-anything-built",
+      "cli:node",
+      "cli:python3"
+    ],
+    "repo": "Egonex-AI/Understand-Anything",
+    "rev": "6ae71878beb50226a1e4b7e2f52ac6468c86f74b",
+    "hash": "sha256-nD0U8v51JY5ooHg8dHBB9mE1eRNwPxgjgcG4QclhKOM=",
+    "path": "understand-anything-plugin/skills/understand-domain"
+  },
+  "understand-explain": {
+    "collection": "understand-anything",
+    "requires": [
+      "claude-code",
+      "plugin:understand-anything-built",
+      "cli:node",
+      "cli:python3"
+    ],
+    "repo": "Egonex-AI/Understand-Anything",
+    "rev": "6ae71878beb50226a1e4b7e2f52ac6468c86f74b",
+    "hash": "sha256-nD0U8v51JY5ooHg8dHBB9mE1eRNwPxgjgcG4QclhKOM=",
+    "path": "understand-anything-plugin/skills/understand-explain"
+  },
+  "understand-figma": {
+    "collection": "understand-anything",
+    "requires": [
+      "claude-code",
+      "plugin:understand-anything-built",
+      "cli:node",
+      "cli:python3"
+    ],
+    "repo": "Egonex-AI/Understand-Anything",
+    "rev": "6ae71878beb50226a1e4b7e2f52ac6468c86f74b",
+    "hash": "sha256-nD0U8v51JY5ooHg8dHBB9mE1eRNwPxgjgcG4QclhKOM=",
+    "path": "understand-anything-plugin/skills/understand-figma"
+  },
+  "understand-knowledge": {
+    "collection": "understand-anything",
+    "requires": [
+      "claude-code",
+      "plugin:understand-anything-built",
+      "cli:node",
+      "cli:python3"
+    ],
+    "repo": "Egonex-AI/Understand-Anything",
+    "rev": "6ae71878beb50226a1e4b7e2f52ac6468c86f74b",
+    "hash": "sha256-nD0U8v51JY5ooHg8dHBB9mE1eRNwPxgjgcG4QclhKOM=",
+    "path": "understand-anything-plugin/skills/understand-knowledge"
+  },
+  "understand-onboard": {
+    "collection": "understand-anything",
+    "requires": [
+      "claude-code",
+      "plugin:understand-anything-built",
+      "cli:node",
+      "cli:python3"
+    ],
+    "repo": "Egonex-AI/Understand-Anything",
+    "rev": "6ae71878beb50226a1e4b7e2f52ac6468c86f74b",
+    "hash": "sha256-nD0U8v51JY5ooHg8dHBB9mE1eRNwPxgjgcG4QclhKOM=",
+    "path": "understand-anything-plugin/skills/understand-onboard"
+  },
+  "unity-animation": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/unity/unity-animation"
+  },
+  "unity-build-pipeline": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/unity/unity-build-pipeline"
+  },
+  "unity-build-size": {
+    "collection": "gamedev",
+    "requires": [
+      "cli:python3"
+    ],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/unity/unity-build-size"
+  },
+  "unity-csharp-scripting": {
+    "collection": "gamedev",
+    "requires": [
+      "cli:python3"
+    ],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/unity/unity-csharp-scripting"
+  },
+  "unity-input-system": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/unity/unity-input-system"
+  },
+  "unity-navmesh": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/unity/unity-navmesh"
+  },
+  "unity-physics": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/unity/unity-physics"
+  },
+  "unity-scriptableobjects": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/unity/unity-scriptableobjects"
+  },
+  "unity-tilemap-2d": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/unity/unity-tilemap-2d"
+  },
+  "unreal-behavior-trees": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/unreal/unreal-behavior-trees"
+  },
+  "unreal-blueprints": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/unreal/unreal-blueprints"
+  },
+  "unreal-cpp-gameplay": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/unreal/unreal-cpp-gameplay"
+  },
+  "unreal-enhanced-input": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/unreal/unreal-enhanced-input"
+  },
+  "unreal-niagara": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/unreal/unreal-niagara"
+  },
+  "unreal-packaging": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/unreal/unreal-packaging"
+  },
+  "unslop": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/unslop"
+  },
+  "using-git-worktrees": {
+    "collection": "superpowers",
+    "requires": [
+      "cli:git"
+    ],
+    "repo": "obra/superpowers",
+    "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
+    "path": "skills/using-git-worktrees"
+  },
+  "using-superpowers": {
+    "collection": "superpowers",
+    "requires": [
+      "extension:superpowers"
+    ],
+    "repo": "obra/superpowers",
+    "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
+    "path": "skills/using-superpowers"
+  },
+  "verification-before-completion": {
+    "collection": "superpowers",
+    "requires": [],
+    "repo": "obra/superpowers",
+    "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
+    "path": "skills/verification-before-completion"
+  },
+  "version-bump": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/version-bump"
+  },
+  "visual-novel": {
+    "collection": "gamedev",
+    "requires": [],
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "rev": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "hash": "sha256-LZtQHWCZEnASrWEenYyHppEyqvcArcSQHPyH5SpUauk=",
+    "path": "skills/genres/visual-novel"
+  },
+  "weekly-digests": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/weekly-digests"
+  },
+  "what-the": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/what-the"
+  },
+  "why": {
+    "collection": "pstack",
+    "requires": [],
+    "repo": "cursor/plugins",
+    "rev": "af458a9b16b38f5777f6961c27cd628910380dfa",
+    "hash": "sha256-V0TZ+EB0yxv6+8jLRkd+yiWEpW/FCQZq0yeq9KUZDps=",
+    "path": "pstack/skills/why"
+  },
+  "wowerpoint": {
+    "collection": "claude-mem",
+    "requires": [
+      "claude-code",
+      "plugin:claude-mem"
+    ],
+    "repo": "thedotmack/claude-mem",
+    "rev": "7bfc40162770570f623240c220384ff74294185a",
+    "hash": "sha256-2gaUjrEXpbVFfdrPOaul9mmoYsJ+uXdrztpAe2s+Xco=",
+    "path": "plugin/skills/wowerpoint"
+  },
+  "writing-plans": {
+    "collection": "superpowers",
+    "requires": [],
+    "repo": "obra/superpowers",
+    "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
+    "path": "skills/writing-plans"
+  },
+  "writing-skills": {
+    "collection": "superpowers",
+    "requires": [
+      "cli:node",
+      "cli:dot"
+    ],
+    "repo": "obra/superpowers",
+    "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "hash": "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=",
+    "path": "skills/writing-skills"
+  }
+}

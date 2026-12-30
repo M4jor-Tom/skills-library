@@ -1,0 +1,1686 @@
+[
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:DietrichGebert/ponytail@bc9ee949d5f439e8b9f3bb92c6d6d3d1e6ebd324:skills/ponytail",
+    "id": "ponytail"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:DietrichGebert/ponytail@bc9ee949d5f439e8b9f3bb92c6d6d3d1e6ebd324:skills/ponytail-audit",
+    "id": "ponytail-audit"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:DietrichGebert/ponytail@bc9ee949d5f439e8b9f3bb92c6d6d3d1e6ebd324:skills/ponytail-debt",
+    "id": "ponytail-debt"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:DietrichGebert/ponytail@bc9ee949d5f439e8b9f3bb92c6d6d3d1e6ebd324:skills/ponytail-gain",
+    "id": "ponytail-gain"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:DietrichGebert/ponytail@bc9ee949d5f439e8b9f3bb92c6d6d3d1e6ebd324:skills/ponytail-help",
+    "id": "ponytail-help"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:DietrichGebert/ponytail@bc9ee949d5f439e8b9f3bb92c6d6d3d1e6ebd324:skills/ponytail-review",
+    "id": "ponytail-review"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand",
+    "id": "understand"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-chat",
+    "id": "understand-chat"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-dashboard",
+    "id": "understand-dashboard"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-diff",
+    "id": "understand-diff"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-domain",
+    "id": "understand-domain"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-explain",
+    "id": "understand-explain"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-figma",
+    "id": "understand-figma"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-knowledge",
+    "id": "understand-knowledge"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-onboard",
+    "id": "understand-onboard"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:M4jor-Tom/claude-ontology-skill@13bfe0ce8c46fbd3d77e9faf94ebeb6ba4f5bab3:skills/ontology",
+    "id": "ontology"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:anthropics/claude-plugins-official@ed404106fcd80ba98ecb7c851e531dcb626d13b7:external_plugins/github",
+    "excluded": "MCP-only plugin; no skill directory."
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:anthropics/claude-plugins-official@ed404106fcd80ba98ecb7c851e531dcb626d13b7:external_plugins/playwright",
+    "excluded": "MCP-only plugin; no skill directory."
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:anthropics/claude-plugins-official@ed404106fcd80ba98ecb7c851e531dcb626d13b7:plugins/claude-md-management/skills/claude-md-improver",
+    "id": "claude-md-improver"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:anthropics/claude-plugins-official@ed404106fcd80ba98ecb7c851e531dcb626d13b7:plugins/frontend-design/skills/frontend-design",
+    "id": "frontend-design"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:ayghri/i-have-adhd@1ecea1993b7fce257ffbd686c070948b5e07eda6:skills/i-have-adhd",
+    "id": "i-have-adhd"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:router",
+    "id": "router"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/disciplines/audio-design",
+    "id": "audio-design"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/disciplines/camera-systems",
+    "id": "camera-systems"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/disciplines/create-game-assets",
+    "id": "create-game-assets"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/disciplines/dialogue-systems",
+    "id": "dialogue-systems"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/disciplines/game-ai",
+    "id": "game-ai"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/disciplines/game-feel",
+    "id": "game-feel"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/disciplines/game-ui-ux",
+    "id": "game-ui-ux"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/disciplines/input-systems",
+    "id": "input-systems"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/disciplines/level-design",
+    "id": "level-design"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/disciplines/performance-optimization",
+    "id": "performance-optimization"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/disciplines/physics-tuning",
+    "id": "physics-tuning"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/disciplines/procedural-gen",
+    "id": "procedural-gen"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/disciplines/save-systems",
+    "id": "save-systems"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/disciplines/shader-programming",
+    "id": "shader-programming"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/genres/card-game",
+    "id": "card-game"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/genres/fps-shooter",
+    "id": "fps-shooter"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/genres/platformer",
+    "id": "platformer"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/genres/puzzle",
+    "id": "puzzle"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/genres/roguelike",
+    "id": "roguelike"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/genres/rpg",
+    "id": "rpg"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/genres/survival-crafting",
+    "id": "survival-crafting"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/genres/tower-defense",
+    "id": "tower-defense"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/genres/visual-novel",
+    "id": "visual-novel"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/godot/godot-2d-movement",
+    "id": "godot-2d-movement"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/godot/godot-3d-essentials",
+    "id": "godot-3d-essentials"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/godot/godot-animation",
+    "id": "godot-animation"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/godot/godot-audio",
+    "id": "godot-audio"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/godot/godot-csharp",
+    "id": "godot-csharp"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/godot/godot-export",
+    "id": "godot-export"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/godot/godot-gdscript",
+    "id": "godot-gdscript"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/godot/godot-multiplayer",
+    "id": "godot-multiplayer"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/godot/godot-nodes-scenes",
+    "id": "godot-nodes-scenes"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/godot/godot-physics",
+    "id": "godot-physics"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/godot/godot-resources",
+    "id": "godot-resources"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/godot/godot-shaders",
+    "id": "godot-shaders"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/godot/godot-signals-groups",
+    "id": "godot-signals-groups"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/godot/godot-tilemap",
+    "id": "godot-tilemap"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/godot/godot-ui-control",
+    "id": "godot-ui-control"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/other-engines/bevy-ecs",
+    "id": "bevy-ecs"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/other-engines/love2d-core",
+    "id": "love2d-core"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/other-engines/pygame-core",
+    "id": "pygame-core"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/other-engines/roblox-datastores",
+    "id": "roblox-datastores"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/other-engines/roblox-luau",
+    "id": "roblox-luau"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/unity/unity-animation",
+    "id": "unity-animation"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/unity/unity-build-pipeline",
+    "id": "unity-build-pipeline"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/unity/unity-csharp-scripting",
+    "id": "unity-csharp-scripting"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/unity/unity-input-system",
+    "id": "unity-input-system"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/unity/unity-navmesh",
+    "id": "unity-navmesh"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/unity/unity-physics",
+    "id": "unity-physics"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/unity/unity-scriptableobjects",
+    "id": "unity-scriptableobjects"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/unity/unity-tilemap-2d",
+    "id": "unity-tilemap-2d"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/unreal/unreal-behavior-trees",
+    "id": "unreal-behavior-trees"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/unreal/unreal-blueprints",
+    "id": "unreal-blueprints"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/unreal/unreal-cpp-gameplay",
+    "id": "unreal-cpp-gameplay"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/unreal/unreal-enhanced-input",
+    "id": "unreal-enhanced-input"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/unreal/unreal-niagara",
+    "id": "unreal-niagara"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/unreal/unreal-packaging",
+    "id": "unreal-packaging"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/web-engines/phaser-arcade-physics",
+    "id": "phaser-arcade-physics"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/web-engines/phaser-core",
+    "id": "phaser-core"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/web-engines/pixijs-rendering",
+    "id": "pixijs-rendering"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/web-engines/threejs-gltf-loading",
+    "id": "threejs-gltf-loading"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/web-engines/threejs-materials-lighting",
+    "id": "threejs-materials-lighting"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/web-engines/threejs-scene-setup",
+    "id": "threejs-scene-setup"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/workflows/game-jam",
+    "id": "game-jam"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/workflows/itch-publish",
+    "id": "itch-publish"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/workflows/prototype-fast",
+    "id": "prototype-fast"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:gamedev-skills/awesome-gamedev-agent-skills@2ee85183666929223cc8b1bdb53da5e7d3fb4804:skills/workflows/steam-publish",
+    "id": "steam-publish"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:nextlevelbuilder/ui-ux-pro-max-skill@1307d97a72e6c1cda572cb65471ae5ce82995218:.claude/skills/banner-design",
+    "id": "banner-design"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:nextlevelbuilder/ui-ux-pro-max-skill@1307d97a72e6c1cda572cb65471ae5ce82995218:.claude/skills/brand",
+    "id": "brand"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:nextlevelbuilder/ui-ux-pro-max-skill@1307d97a72e6c1cda572cb65471ae5ce82995218:.claude/skills/design",
+    "id": "design"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:nextlevelbuilder/ui-ux-pro-max-skill@1307d97a72e6c1cda572cb65471ae5ce82995218:.claude/skills/design-system",
+    "id": "design-system"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:nextlevelbuilder/ui-ux-pro-max-skill@1307d97a72e6c1cda572cb65471ae5ce82995218:.claude/skills/slides",
+    "id": "slides"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:nextlevelbuilder/ui-ux-pro-max-skill@1307d97a72e6c1cda572cb65471ae5ce82995218:.claude/skills/ui-styling",
+    "id": "ui-styling"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:nextlevelbuilder/ui-ux-pro-max-skill@1307d97a72e6c1cda572cb65471ae5ce82995218:.claude/skills/ui-ux-pro-max",
+    "id": "ui-ux-pro-max"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/brainstorming",
+    "id": "brainstorming"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/dispatching-parallel-agents",
+    "id": "dispatching-parallel-agents"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/executing-plans",
+    "id": "executing-plans"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/finishing-a-development-branch",
+    "id": "finishing-a-development-branch"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/receiving-code-review",
+    "id": "receiving-code-review"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/requesting-code-review",
+    "id": "requesting-code-review"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/subagent-driven-development",
+    "id": "subagent-driven-development"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/systematic-debugging",
+    "id": "systematic-debugging"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/test-driven-development",
+    "id": "test-driven-development"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/using-git-worktrees",
+    "id": "using-git-worktrees"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/using-superpowers",
+    "id": "using-superpowers"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/verification-before-completion",
+    "id": "verification-before-completion"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/writing-plans",
+    "id": "writing-plans"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/writing-skills",
+    "id": "writing-skills"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:skills/game-from-ontology",
+    "id": "game-from-ontology"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:skills/graphify",
+    "id": "graphify"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:skills/llm-council",
+    "id": "llm-council"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:skills/markitdown",
+    "id": "markitdown"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:skills/playwright-cli",
+    "id": "playwright-cli"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/babysit",
+    "id": "babysit"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/ccs-align",
+    "id": "ccs-align"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/cloud-sync",
+    "id": "cloud-sync"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/design-is",
+    "id": "design-is"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/do",
+    "id": "do"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/how-it-works",
+    "id": "how-it-works"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/knowledge-agent",
+    "id": "knowledge-agent"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/learn-codebase",
+    "id": "learn-codebase"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/make-plan",
+    "id": "make-plan"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/mem-search",
+    "id": "mem-search"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/mode-creator",
+    "id": "mode-creator"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/oh-my-issues",
+    "id": "oh-my-issues"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/pathfinder",
+    "id": "pathfinder"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/smart-explore",
+    "id": "smart-explore"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/standup",
+    "id": "standup"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/timeline-report",
+    "id": "timeline-report"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/version-bump",
+    "id": "version-bump"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/weekly-digests",
+    "id": "weekly-digests"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/what-the",
+    "id": "what-the"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/wowerpoint",
+    "id": "wowerpoint"
+  },
+  {
+    "candidate": "claude/game-dev@e8b1a9980146b42ac0f6dec7f65e854bfa7a8242:vendor/claude-code-setup/templates/skills/bootstrap",
+    "id": "bootstrap"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:DietrichGebert/ponytail@bc9ee949d5f439e8b9f3bb92c6d6d3d1e6ebd324:skills/ponytail",
+    "id": "ponytail"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:DietrichGebert/ponytail@bc9ee949d5f439e8b9f3bb92c6d6d3d1e6ebd324:skills/ponytail-audit",
+    "id": "ponytail-audit"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:DietrichGebert/ponytail@bc9ee949d5f439e8b9f3bb92c6d6d3d1e6ebd324:skills/ponytail-debt",
+    "id": "ponytail-debt"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:DietrichGebert/ponytail@bc9ee949d5f439e8b9f3bb92c6d6d3d1e6ebd324:skills/ponytail-gain",
+    "id": "ponytail-gain"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:DietrichGebert/ponytail@bc9ee949d5f439e8b9f3bb92c6d6d3d1e6ebd324:skills/ponytail-help",
+    "id": "ponytail-help"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:DietrichGebert/ponytail@bc9ee949d5f439e8b9f3bb92c6d6d3d1e6ebd324:skills/ponytail-review",
+    "id": "ponytail-review"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand",
+    "id": "understand"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-chat",
+    "id": "understand-chat"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-dashboard",
+    "id": "understand-dashboard"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-diff",
+    "id": "understand-diff"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-domain",
+    "id": "understand-domain"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-explain",
+    "id": "understand-explain"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-figma",
+    "id": "understand-figma"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-knowledge",
+    "id": "understand-knowledge"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:Egonex-AI/Understand-Anything@6ae71878beb50226a1e4b7e2f52ac6468c86f74b:understand-anything-plugin/skills/understand-onboard",
+    "id": "understand-onboard"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:anthropics/claude-plugins-official@ed404106fcd80ba98ecb7c851e531dcb626d13b7:external_plugins/github",
+    "excluded": "MCP-only plugin; no skill directory."
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:anthropics/claude-plugins-official@ed404106fcd80ba98ecb7c851e531dcb626d13b7:external_plugins/playwright",
+    "excluded": "MCP-only plugin; no skill directory."
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:anthropics/claude-plugins-official@ed404106fcd80ba98ecb7c851e531dcb626d13b7:plugins/claude-md-management/skills/claude-md-improver",
+    "id": "claude-md-improver"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:anthropics/claude-plugins-official@ed404106fcd80ba98ecb7c851e531dcb626d13b7:plugins/frontend-design/skills/frontend-design",
+    "id": "frontend-design"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:ayghri/i-have-adhd@1ecea1993b7fce257ffbd686c070948b5e07eda6:skills/i-have-adhd",
+    "id": "i-have-adhd"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:nextlevelbuilder/ui-ux-pro-max-skill@1307d97a72e6c1cda572cb65471ae5ce82995218:.claude/skills/banner-design",
+    "id": "banner-design"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:nextlevelbuilder/ui-ux-pro-max-skill@1307d97a72e6c1cda572cb65471ae5ce82995218:.claude/skills/brand",
+    "id": "brand"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:nextlevelbuilder/ui-ux-pro-max-skill@1307d97a72e6c1cda572cb65471ae5ce82995218:.claude/skills/design",
+    "id": "design"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:nextlevelbuilder/ui-ux-pro-max-skill@1307d97a72e6c1cda572cb65471ae5ce82995218:.claude/skills/design-system",
+    "id": "design-system"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:nextlevelbuilder/ui-ux-pro-max-skill@1307d97a72e6c1cda572cb65471ae5ce82995218:.claude/skills/slides",
+    "id": "slides"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:nextlevelbuilder/ui-ux-pro-max-skill@1307d97a72e6c1cda572cb65471ae5ce82995218:.claude/skills/ui-styling",
+    "id": "ui-styling"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:nextlevelbuilder/ui-ux-pro-max-skill@1307d97a72e6c1cda572cb65471ae5ce82995218:.claude/skills/ui-ux-pro-max",
+    "id": "ui-ux-pro-max"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/brainstorming",
+    "id": "brainstorming"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/dispatching-parallel-agents",
+    "id": "dispatching-parallel-agents"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/executing-plans",
+    "id": "executing-plans"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/finishing-a-development-branch",
+    "id": "finishing-a-development-branch"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/receiving-code-review",
+    "id": "receiving-code-review"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/requesting-code-review",
+    "id": "requesting-code-review"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/subagent-driven-development",
+    "id": "subagent-driven-development"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/systematic-debugging",
+    "id": "systematic-debugging"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/test-driven-development",
+    "id": "test-driven-development"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/using-git-worktrees",
+    "id": "using-git-worktrees"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/using-superpowers",
+    "id": "using-superpowers"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/verification-before-completion",
+    "id": "verification-before-completion"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/writing-plans",
+    "id": "writing-plans"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797:skills/writing-skills",
+    "id": "writing-skills"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:skills/graphify",
+    "id": "graphify"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:skills/llm-council",
+    "id": "llm-council"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:skills/markitdown",
+    "id": "markitdown"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:skills/playwright-cli",
+    "id": "playwright-cli"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/babysit",
+    "id": "babysit"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/ccs-align",
+    "id": "ccs-align"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/cloud-sync",
+    "id": "cloud-sync"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/design-is",
+    "id": "design-is"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/do",
+    "id": "do"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/how-it-works",
+    "id": "how-it-works"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/knowledge-agent",
+    "id": "knowledge-agent"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/learn-codebase",
+    "id": "learn-codebase"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/make-plan",
+    "id": "make-plan"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/mem-search",
+    "id": "mem-search"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/mode-creator",
+    "id": "mode-creator"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/oh-my-issues",
+    "id": "oh-my-issues"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/pathfinder",
+    "id": "pathfinder"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/smart-explore",
+    "id": "smart-explore"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/standup",
+    "id": "standup"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/timeline-report",
+    "id": "timeline-report"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/version-bump",
+    "id": "version-bump"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/weekly-digests",
+    "id": "weekly-digests"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/what-the",
+    "id": "what-the"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:thedotmack/claude-mem@7bfc40162770570f623240c220384ff74294185a:plugin/skills/wowerpoint",
+    "id": "wowerpoint"
+  },
+  {
+    "candidate": "claude/power-dev@6676c78db9b15fff0c658632a9743686d25ef48b:vendor/claude-code-setup/templates/skills/bootstrap",
+    "id": "bootstrap"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/architect",
+    "id": "architect"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/arena",
+    "id": "arena"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/automate-me",
+    "id": "automate-me"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/benchmark-checklist",
+    "id": "benchmark-checklist"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/blast-radius",
+    "id": "blast-radius"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/bro",
+    "id": "bro"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/correct",
+    "id": "correct"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/create-formal-verification-skill",
+    "id": "create-formal-verification-skill"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/create-verification-skill",
+    "id": "create-verification-skill"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/figure-it-out",
+    "id": "figure-it-out"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/how",
+    "id": "how"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/in-your-own-words",
+    "id": "in-your-own-words"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/interrogate",
+    "id": "interrogate"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/ketchup",
+    "id": "ketchup"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/ketchup-video",
+    "id": "ketchup-video"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/maintain-formal-verification-skill",
+    "id": "maintain-formal-verification-skill"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/maintain-verification-skill",
+    "id": "maintain-verification-skill"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/make-bot-ui",
+    "id": "make-bot-ui"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/no-comments",
+    "id": "no-comments"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/no-prose",
+    "id": "no-prose"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/poteto-help",
+    "id": "poteto-help"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/poteto-mode",
+    "id": "poteto-mode"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-attack-the-premise",
+    "id": "principle-attack-the-premise"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-boundary-discipline",
+    "id": "principle-boundary-discipline"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-build-the-lever",
+    "id": "principle-build-the-lever"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-encode-lessons-in-structure",
+    "id": "principle-encode-lessons-in-structure"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-exhaust-the-design-space",
+    "id": "principle-exhaust-the-design-space"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-experience-first",
+    "id": "principle-experience-first"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-explain-the-number",
+    "id": "principle-explain-the-number"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-fix-root-causes",
+    "id": "principle-fix-root-causes"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-foundational-thinking",
+    "id": "principle-foundational-thinking"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-guard-the-context-window",
+    "id": "principle-guard-the-context-window"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-laziness-protocol",
+    "id": "principle-laziness-protocol"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-make-operations-idempotent",
+    "id": "principle-make-operations-idempotent"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-migrate-callers-then-delete-legacy-apis",
+    "id": "principle-migrate-callers-then-delete-legacy-apis"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-minimize-reader-load",
+    "id": "principle-minimize-reader-load"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-model-the-domain",
+    "id": "principle-model-the-domain"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-never-block-on-the-human",
+    "id": "principle-never-block-on-the-human"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-outcome-oriented-execution",
+    "id": "principle-outcome-oriented-execution"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-prove-it-works",
+    "id": "principle-prove-it-works"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-redesign-from-first-principles",
+    "id": "principle-redesign-from-first-principles"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-separate-before-serializing-shared-state",
+    "id": "principle-separate-before-serializing-shared-state"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-sequence-verifiable-units",
+    "id": "principle-sequence-verifiable-units"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-subtract-before-you-add",
+    "id": "principle-subtract-before-you-add"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-test-behavior-not-implementation",
+    "id": "principle-test-behavior-not-implementation"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/principle-type-system-discipline",
+    "id": "principle-type-system-discipline"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/recall",
+    "id": "recall"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/reflect",
+    "id": "reflect"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/reframe",
+    "id": "reframe"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/setup-pstack",
+    "id": "setup-pstack"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/sharpen",
+    "id": "sharpen"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/show-me-your-work",
+    "id": "show-me-your-work"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/statechart",
+    "id": "statechart"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/swarm",
+    "id": "swarm"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/tdd",
+    "id": "tdd"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/teach",
+    "id": "teach"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/technical-writing",
+    "id": "technical-writing"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/typescript-best-practices",
+    "id": "typescript-best-practices"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/unslop",
+    "id": "unslop"
+  },
+  {
+    "candidate": "cursor/plugins@af458a9b16b38f5777f6961c27cd628910380dfa:pstack/skills/why",
+    "id": "why"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356:skills/ponytail",
+    "id": "ponytail"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356:skills/ponytail-audit",
+    "id": "ponytail-audit"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356:skills/ponytail-debt",
+    "id": "ponytail-debt"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356:skills/ponytail-gain",
+    "id": "ponytail-gain"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356:skills/ponytail-help",
+    "id": "ponytail-help"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356:skills/ponytail-review",
+    "id": "ponytail-review"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356:skills/ponytail-task-to-pr",
+    "id": "ponytail-task-to-pr"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:M4jor-Tom/claude-ontology-skill@83580144b48276d69b71a69a70a77ece0448e939:skills/ontology",
+    "id": "ontology"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:anthropics/claude-plugins-official@c976f697a0dd0ea98e9836908c6954f490674239:plugins/claude-md-management/skills/claude-md-improver",
+    "id": "claude-md-improver"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:anthropics/claude-plugins-official@c976f697a0dd0ea98e9836908c6954f490674239:plugins/frontend-design/skills/frontend-design",
+    "id": "frontend-design"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:router",
+    "id": "router"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/disciplines/ai-behavior-trees-utility-ai",
+    "id": "ai-behavior-trees-utility-ai"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/disciplines/audio-design",
+    "id": "audio-design"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/disciplines/camera-systems",
+    "id": "camera-systems"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/disciplines/create-game-assets",
+    "id": "create-game-assets"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/disciplines/dialogue-systems",
+    "id": "dialogue-systems"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/disciplines/game-ai",
+    "id": "game-ai"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/disciplines/game-feel",
+    "id": "game-feel"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/disciplines/game-ui-ux",
+    "id": "game-ui-ux"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/disciplines/input-systems",
+    "id": "input-systems"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/disciplines/level-design",
+    "id": "level-design"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/disciplines/performance-optimization",
+    "id": "performance-optimization"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/disciplines/physics-tuning",
+    "id": "physics-tuning"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/disciplines/procedural-gen",
+    "id": "procedural-gen"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/disciplines/save-systems",
+    "id": "save-systems"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/disciplines/shader-programming",
+    "id": "shader-programming"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/ebitengine/ebitengine-game",
+    "id": "ebitengine-game"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/genres/card-game",
+    "id": "card-game"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/genres/fps-shooter",
+    "id": "fps-shooter"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/genres/platformer",
+    "id": "platformer"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/genres/puzzle",
+    "id": "puzzle"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/genres/roguelike",
+    "id": "roguelike"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/genres/rpg",
+    "id": "rpg"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/genres/survival-crafting",
+    "id": "survival-crafting"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/genres/tower-defense",
+    "id": "tower-defense"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/genres/visual-novel",
+    "id": "visual-novel"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-2d-movement",
+    "id": "godot-2d-movement"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-3d-essentials",
+    "id": "godot-3d-essentials"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-animation",
+    "id": "godot-animation"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-audio",
+    "id": "godot-audio"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-csharp",
+    "id": "godot-csharp"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-export",
+    "id": "godot-export"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-gdscript",
+    "id": "godot-gdscript"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-gdscript-headless-testing",
+    "id": "godot-gdscript-headless-testing"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-multiplayer",
+    "id": "godot-multiplayer"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-nodes-scenes",
+    "id": "godot-nodes-scenes"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-physics",
+    "id": "godot-physics"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-resources",
+    "id": "godot-resources"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-shaders",
+    "id": "godot-shaders"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-signals-groups",
+    "id": "godot-signals-groups"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-tilemap",
+    "id": "godot-tilemap"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/godot/godot-ui-control",
+    "id": "godot-ui-control"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/other-engines/bevy-ecs",
+    "id": "bevy-ecs"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/other-engines/defold-core",
+    "id": "defold-core"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/other-engines/love2d-core",
+    "id": "love2d-core"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/other-engines/pygame-core",
+    "id": "pygame-core"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/other-engines/roblox-characters",
+    "id": "roblox-characters"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/other-engines/roblox-datastores",
+    "id": "roblox-datastores"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/other-engines/roblox-luau",
+    "id": "roblox-luau"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/other-engines/roblox-networking",
+    "id": "roblox-networking"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/other-engines/roblox-physics",
+    "id": "roblox-physics"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/other-engines/roblox-simulator-economy",
+    "id": "roblox-simulator-economy"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/other-engines/roblox-studio-workflow",
+    "id": "roblox-studio-workflow"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/other-engines/roblox-ui",
+    "id": "roblox-ui"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/unity/unity-animation",
+    "id": "unity-animation"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/unity/unity-build-pipeline",
+    "id": "unity-build-pipeline"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/unity/unity-build-size",
+    "id": "unity-build-size"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/unity/unity-csharp-scripting",
+    "id": "unity-csharp-scripting"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/unity/unity-input-system",
+    "id": "unity-input-system"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/unity/unity-navmesh",
+    "id": "unity-navmesh"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/unity/unity-physics",
+    "id": "unity-physics"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/unity/unity-scriptableobjects",
+    "id": "unity-scriptableobjects"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/unity/unity-tilemap-2d",
+    "id": "unity-tilemap-2d"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/unreal/unreal-behavior-trees",
+    "id": "unreal-behavior-trees"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/unreal/unreal-blueprints",
+    "id": "unreal-blueprints"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/unreal/unreal-cpp-gameplay",
+    "id": "unreal-cpp-gameplay"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/unreal/unreal-enhanced-input",
+    "id": "unreal-enhanced-input"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/unreal/unreal-niagara",
+    "id": "unreal-niagara"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/unreal/unreal-packaging",
+    "id": "unreal-packaging"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/web-engines/phaser-arcade-physics",
+    "id": "phaser-arcade-physics"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/web-engines/phaser-core",
+    "id": "phaser-core"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/web-engines/pixijs-rendering",
+    "id": "pixijs-rendering"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/web-engines/threejs-gltf-loading",
+    "id": "threejs-gltf-loading"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/web-engines/threejs-materials-lighting",
+    "id": "threejs-materials-lighting"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/web-engines/threejs-scene-setup",
+    "id": "threejs-scene-setup"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/workflows/game-docs",
+    "id": "game-docs"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/workflows/game-jam",
+    "id": "game-jam"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/workflows/itch-publish",
+    "id": "itch-publish"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/workflows/prototype-fast",
+    "id": "prototype-fast"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:gamedev-skills/awesome-gamedev-agent-skills@c6ca6c41c839b68319ffc08430b99ab768debc32:skills/workflows/steam-publish",
+    "id": "steam-publish"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:nextlevelbuilder/ui-ux-pro-max-skill@24355cfcc5296872bd9ebda9fe523f8b92230075:.claude/skills/banner-design",
+    "id": "banner-design"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:nextlevelbuilder/ui-ux-pro-max-skill@24355cfcc5296872bd9ebda9fe523f8b92230075:.claude/skills/brand",
+    "id": "brand"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:nextlevelbuilder/ui-ux-pro-max-skill@24355cfcc5296872bd9ebda9fe523f8b92230075:.claude/skills/design",
+    "id": "design"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:nextlevelbuilder/ui-ux-pro-max-skill@24355cfcc5296872bd9ebda9fe523f8b92230075:.claude/skills/design-system",
+    "id": "design-system"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:nextlevelbuilder/ui-ux-pro-max-skill@24355cfcc5296872bd9ebda9fe523f8b92230075:.claude/skills/slides",
+    "id": "slides"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:nextlevelbuilder/ui-ux-pro-max-skill@24355cfcc5296872bd9ebda9fe523f8b92230075:.claude/skills/ui-styling",
+    "id": "ui-styling"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:nextlevelbuilder/ui-ux-pro-max-skill@24355cfcc5296872bd9ebda9fe523f8b92230075:.claude/skills/ui-ux-pro-max",
+    "id": "ui-ux-pro-max"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:npm:pi-subagents@0.90.0:skills/council-mode",
+    "id": "council-mode"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:npm:pi-subagents@0.90.0:skills/pi-subagents",
+    "id": "pi-subagents"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:npm:pi-ultra-compact@1.3.0:skills/ultra-compact",
+    "id": "ultra-compact"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/brainstorming",
+    "id": "brainstorming"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/diagnosing-superpowers",
+    "id": "diagnosing-superpowers"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/dispatching-parallel-agents",
+    "id": "dispatching-parallel-agents"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/executing-plans",
+    "id": "executing-plans"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/finishing-a-development-branch",
+    "id": "finishing-a-development-branch"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/receiving-code-review",
+    "id": "receiving-code-review"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/requesting-code-review",
+    "id": "requesting-code-review"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/subagent-driven-development",
+    "id": "subagent-driven-development"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/systematic-debugging",
+    "id": "systematic-debugging"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/test-driven-development",
+    "id": "test-driven-development"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/using-git-worktrees",
+    "id": "using-git-worktrees"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/using-superpowers",
+    "id": "using-superpowers"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/verification-before-completion",
+    "id": "verification-before-completion"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/writing-plans",
+    "id": "writing-plans"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/writing-skills",
+    "id": "writing-skills"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:skills/context7",
+    "id": "context7"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:skills/graphify",
+    "id": "graphify"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:skills/llm-council",
+    "id": "llm-council"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:skills/markitdown",
+    "id": "markitdown"
+  },
+  {
+    "candidate": "pi/game-dev@75664ad589d0bb346d72bfe5f15ed643c5df344a:skills/playwright-cli",
+    "id": "playwright-cli"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356:skills/ponytail",
+    "id": "ponytail"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356:skills/ponytail-audit",
+    "id": "ponytail-audit"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356:skills/ponytail-debt",
+    "id": "ponytail-debt"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356:skills/ponytail-gain",
+    "id": "ponytail-gain"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356:skills/ponytail-help",
+    "id": "ponytail-help"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356:skills/ponytail-review",
+    "id": "ponytail-review"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:DietrichGebert/ponytail@4b36f09c2754e7663f93afe1ee8b79b684e59356:skills/ponytail-task-to-pr",
+    "id": "ponytail-task-to-pr"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:anthropics/claude-plugins-official@c976f697a0dd0ea98e9836908c6954f490674239:plugins/claude-md-management/skills/claude-md-improver",
+    "id": "claude-md-improver"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:anthropics/claude-plugins-official@c976f697a0dd0ea98e9836908c6954f490674239:plugins/frontend-design/skills/frontend-design",
+    "id": "frontend-design"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:nextlevelbuilder/ui-ux-pro-max-skill@24355cfcc5296872bd9ebda9fe523f8b92230075:.claude/skills/banner-design",
+    "id": "banner-design"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:nextlevelbuilder/ui-ux-pro-max-skill@24355cfcc5296872bd9ebda9fe523f8b92230075:.claude/skills/brand",
+    "id": "brand"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:nextlevelbuilder/ui-ux-pro-max-skill@24355cfcc5296872bd9ebda9fe523f8b92230075:.claude/skills/design",
+    "id": "design"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:nextlevelbuilder/ui-ux-pro-max-skill@24355cfcc5296872bd9ebda9fe523f8b92230075:.claude/skills/design-system",
+    "id": "design-system"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:nextlevelbuilder/ui-ux-pro-max-skill@24355cfcc5296872bd9ebda9fe523f8b92230075:.claude/skills/slides",
+    "id": "slides"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:nextlevelbuilder/ui-ux-pro-max-skill@24355cfcc5296872bd9ebda9fe523f8b92230075:.claude/skills/ui-styling",
+    "id": "ui-styling"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:nextlevelbuilder/ui-ux-pro-max-skill@24355cfcc5296872bd9ebda9fe523f8b92230075:.claude/skills/ui-ux-pro-max",
+    "id": "ui-ux-pro-max"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:npm:pi-subagents@0.90.0:skills/council-mode",
+    "id": "council-mode"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:npm:pi-subagents@0.90.0:skills/pi-subagents",
+    "id": "pi-subagents"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:npm:pi-ultra-compact@1.3.0:skills/ultra-compact",
+    "id": "ultra-compact"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/brainstorming",
+    "id": "brainstorming"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/diagnosing-superpowers",
+    "id": "diagnosing-superpowers"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/dispatching-parallel-agents",
+    "id": "dispatching-parallel-agents"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/executing-plans",
+    "id": "executing-plans"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/finishing-a-development-branch",
+    "id": "finishing-a-development-branch"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/receiving-code-review",
+    "id": "receiving-code-review"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/requesting-code-review",
+    "id": "requesting-code-review"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/subagent-driven-development",
+    "id": "subagent-driven-development"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/systematic-debugging",
+    "id": "systematic-debugging"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/test-driven-development",
+    "id": "test-driven-development"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/using-git-worktrees",
+    "id": "using-git-worktrees"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/using-superpowers",
+    "id": "using-superpowers"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/verification-before-completion",
+    "id": "verification-before-completion"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/writing-plans",
+    "id": "writing-plans"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195:skills/writing-skills",
+    "id": "writing-skills"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:skills/context7",
+    "id": "context7"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:skills/graphify",
+    "id": "graphify"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:skills/llm-council",
+    "id": "llm-council"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:skills/markitdown",
+    "id": "markitdown"
+  },
+  {
+    "candidate": "pi/power-dev@612e9e5d726c5d08fcf69e899d17741e5cbe86b2:skills/playwright-cli",
+    "id": "playwright-cli"
+  }
+]
